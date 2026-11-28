@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+    <header>
+        <title>PS2 Games From Ports</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+    </header>
+    <body class="w3-blue-gray">
+
+        <!-- side bar -->
+        <div class="w3-sidebar w3-bar-block w3-card w3-animate-left w3-pale-blue" id="sideBar">
+            <button class="w3-bar-item w3-button w3-large w3-pale-blue" onclick="closeBar()">Close &times;</button>
+            <a href="#startBt" class="w3-bar-item w3-button w3-blue-gray">Start</a>
+            <a href="#OPLBt" class="w3-bar-item w3-button w3-blue-gray">OPL</a>
+            <a href="#POPSBt" class="w3-bar-item w3-button w3-blue-gray">POPS</a>
+            <a href="#SMBBt" class="w3-bar-item w3-button w3-blue-gray">SMB</a>
+        </div>
+        <div id="main">
+
+            
+            <div class="w3-container w3-pale-green">
+                <h1 class="w3-monospace w3-center">Playing PS2 Games without the Disc Reader</h1>
+            </div>
+            <!--bar button-->
+            <div class="w3-pale-green w3-bottom">
+                <button id="openBar" class="w3-button w3-pale-green w3-xlarge" onclick="openBar()">&#9776;</button>
+            </div>
+
+            
+            <button onclick="openSection('start')" class="w3-button w3-block w3-left-align" id="startBt"> Start</button>
+
+            <!--start accordion-->
+            <div id="start" class="w3-container w3-hide">
+                <p>The PS2 was and still is a great console. Until its disc laser, or the whole drive even, put in their resignation.
+                    That's what happened to the larger, black model below.
+                    That's my childhood PS2, which refuses to read discs or open its tray.
+
+                    <img src="/images/sizeComparison.jpg" alt="slim and regular ps2 models" class="ps2s">
+                    <br>
+                    The silver one is my PS2 slim, which top loads like a Gamecube at the push of a button,
+                    so the drive should never get stuck like the old model.
+                    However the disc laser is still vulnerable, and in the interest of preserving it and my games,
+                    I leart how to transfer the games to usb drives and play them off the ports.
+                    This puts less strain on the laser, since I don't need it for every game.
+                    And in the event it does give out, I have alternative ways to play.
+                    <br>
+                    <br>
+                    Technically, the old PS2 would still be good for this, even with a broken drive and laser.
+                    None of these methods require opening the drive at all.
+                    But while I set it down, apparently something important inside decided to quit on me,
+                    because plugging the console in gives no picture and no sound, even with cables that I know work.
+
+                    
+                </p>
+
+                <button onclick="openSection('expansion')" class="w3-button w3-block w3-left-align">Expansion Bay</button>
+
+                <div id="expansion" class="w3-container w3-hide">
+                    <p>It is a slight shame the big one is a paper weight, 
+                        as there's one method of loading games disc drive-less that you can only do on a big one.
+                    <img src="/images/expansionBay.jpg" alt="expansion bay of PS2" class="ps2s">
+                    The regular PS2 has an expansion bay that an HDD could be connected to. 
+                    It would be able to hold a whole game collection comfortably, without some of the usb OPL problems described later.
+                    The slim model negates this feature to maintain a small form factor. </p>
+
+                </div>
+
+                <button onclick="openSection('materials')" class="w3-button w3-block w3-left-align">Materials</button>
+
+                <div id="materials" class="w3-container w3-hide">
+                    <p>For any of these methods, a FreeMcBoot card is absolutely necessary.
+                        It's a softmod for the PS2, meaning you put the card into the memory slot,
+                        then it's modded. You take it out, and it's normal again.
+                    <img src="/images/fmcb.jpg" alt="Free Mcboot card" class="ps2s">
+
+                    I bought this one years ago, when the black PS2 started giving up on life. 
+                    They cost like fifteen dollars or so. It's possible to make them with an extra memory card, but it usually requires buying other equipment,
+                    and can be confusing.
+
+                    The OPL USB and POPS USB methods both require flash drives.
+                     A few because they don't play nice with each other, so having the PS2 and PSX games together on one doesn't work well.
+                     They have to be FAT 32, which usually is limited to 32gb or below, however there are tools to format larger drives to FAT 32.
+
+                     The SMB method requires an ethernet cable and the mercy of the Sony gods.
+                    </p>
+
+                </div>
+            </div>
+
+            <button onclick="openSection('OPL')" class="w3-button w3-block w3-left-align" id="OPLBt"> PS2 Games on OPL with USB</button>
+            <!--OPL accordion-->
+            <div id="OPL" class="w3-container w3-hide">
+                <p>Playing PS2 .iso files on a usb is easy. Which is good, because the sections after aren't.</p>
+                    <ol>
+                        <li>Put .iso file in DVD folder of usb formatted to FAT32.</li>
+                        <li>Plug usb into PS2.</li>
+                        <li>Start OPL.</li>
+                        <li>Start Game.</li>
+                    </ol>
+
+                    <br>
+                    <h4 class="w3-center">Limitations</h4>
+                    <p>
+                    This method is limited by the PS2 usb drives being 1.1. They only go so fast and it will never be as fast as the disc reader.
+                    There's conflicting opinions of it's too slow to play games vs. newer OPL versions fix the issues.
+                    One thing it's supposed to struggle with is playing FMVs.
+                    I thought this was exagerated because I played nearly all of the Wrath of Cortex on this method as my test subject.
+                    It played as smooth as a rushed game that you can't play through without encountering a dozen glitches can, including the cutscenes.
+                    Then, I attempted Snoopy vs. The Red Baron, and it lagged horrendously on the opening FMV, and refused to load unless I skipped that scene.
+                    </p>
+
+                    <br>
+                    <p>
+                    The second limitation I discovered when I got a Playstation EyeToy camera. 
+                    </p>
+                    <h4 class="w3-center">EyeToy</h4>
+                <img src="/images/eyetoyFront.jpg" alt="eyetoy front" class="eyetoy">
+
+                <p>The EyeToy is a usb camera for the PS2 that only ever got about a dozen games, even less in the states.
+                    It's a lot like the Xbox Kinect, except worse picture quality. But that's made up for by the fact it actually works consistently.
+                    I found one and a copy of the AntiGrav game for it, and it all worked perfectly, until I dumped AntiGrav on the usb.
+                    The PS2 has two usb ports, one for the drive and another for the camera, so I thought it'd work.
+                    However there was no picture. Apparently, OPL hijacks both usb ports and turns them to a mode it needs for runnig the .isos. 
+                </p>
+
+                <p>The last issue is that FAT32 drives can only hold files of less than 4gb.
+                    And PS2 games can be larger than that, unfortunately.
+                    There are ways to split the files, but I never learnt to do that, because the later described SMB method solves all these problems.
+                </p>
+
+
+                <button onclick="openSection('changingOPL')" class="w3-button w3-block w3-left-align"> Changing OPL Versions</button>
+
+                <div id="changingOPL" class="w3-container w3-hide">
+                    <p> You can change the version of OPL you're using. There's a bunch of them
+                        If you put a new version on the usb drive, and go into UlaunchElf,
+                        you can swap them out.
+                        <br>
+                        I've done it a few times and still have no idea if it helps anything. The UIs look different at least.
+                        <br>
+                        I'll still probably try it again next time I'm frustrated trying to get something new to work,
+                        and want to make a vain attempt at pleading with the ghost of Sony past.
+                    </p>
+                </div>
+            </div>
+
+            
+            <button onclick="openSection('POPS')" class="w3-button w3-block w3-left-align" id="POPSBt"> PSX Games on POPS with USB</button>
+            <!---POPS Accordion-->
+            <div id="POPS" class="w3-container w3-hide">
+
+                
+                <button onclick="openSection('fusingBin')" class="w3-button w3-block w3-left-align"> Games with multiple tracks</button>
+
+                <div id="fusingBin" class="w3-container w3-hide">
+                    <p>Most PSX games come out with one .cue file and one .bin file when you extract them from the disc.
+                        And then some have two or three .bin files. 
+                        And then some more have twenty plus .bin files for what seems like no good reason.
+                        <br>
+                        From what little I've seen, it's always two or twenty with no in-between.
+                        But CDmage can fix all of them.
+                        <br>
+                        In CDmage, opening the game's .cue file, and saving it again will give you a new .cue file,
+                        and a .bin file that's combined from all the .bin files.
+                    </p>
+
+                <h3 class="w3-center w3-monospace">CDmage Slides</h3>
+                <div class="w3-content w3-display-container w3-center">
+                <div class="w3-display-container  CDMAGEslides">
+                    <img  src="/images/cdmage.png" alt="CDmage fusing files.">
+                    <div class="w3-display-bottomleft w3-medium w3-container w3-padding-16 w3-black w3-monospace">
+                        CDmage
+                    </div>
+                </div>
+
+                <div class="w3-display-container CDMAGEslides">
+                    <img  src="/images/bin.png" alt="Fused Bin File">
+                    <div class="w3-display-bottomleft w3-medium w3-container w3-padding-16 w3-black w3-monospace">
+                        Fused bin File
+                    </div>
+                </div>
+                
+
+                <button class="w3-button w3-black w3-display-left" onclick="plusDivs(-1, 'CDMAGEslides')">&#10094;</button>
+                <button class="w3-button w3-black w3-display-right" onclick="plusDivs(1, 'CDMAGEslides')">&#10095;</button>
+            </div>
+                </div>
+            <p>Now move the cue2pops.exe file into the folder with the game's new .cue and .bin 
+                Drag the .cue file into the exe and it will make a .vcd file for the game.
+                <br>
+                Bring the .cue, .bin, and .vcd files into the usb drive with the POPS folder.
+            </p>
+
+            <p>This is the file structure inside the USB.
+                All the .ELF files are the same popstarter.elf file, just renamed. So copy one,
+                 and rename it to 'XX.gamename.elf'. It has to be the exact game file name or
+                 or the PS2 gets very confused.
+            </p>
+            <img src="/images/usb.png" alt="usb file structure" class="screenshots">
+
+            <p>Inside the 'POPs' folder goes another copy of the game's elfstarter, along with the .vcd file.
+                It will also have a folder with the game's name, again matching the name on the elfstarter.
+            </p>
+            <img src="/images/insidePopsFolder.png" alt="inside the POPS folder" class="screenshots">
+
+            <p>Inside the game folder is the .bin and .cue files, and another copy of the elfstarter.
+                One of these copies of the elfstarter is probably redundant and can be deleted to save space,
+                but I haven't been bothered to figure out which yet.
+            </p>
+            <img src="/images/insideGameFolder.png" alt="inside the game's folder" class="screenshots">
+
+            <h4 class="w3-center">Result</h4>
+            <P>So far, this has worked well for all the games I've tried. It takes a worringly long time to load,
+                and my version's UI for quitting the game is in Japanese, but it works.
+                <br>
+                Except Crash Bash. That game loaded, then died when I tried to start it.
+                But in the event of the disc or the disc laser dying, 
+                I don't think I'm losing much not being able to play Crash bash.
+            </P>
+            </div>
+
+            <!--SMB accordion-->
+            <button onclick="openSection('SMB')" class="w3-button w3-block w3-left-align" id="SMBBt"> PS2 Games on SMB Server</button>
+            <div id="SMB" class="w3-container w3-hide">
+                <p>This method fixes the issues of the usb method, such as slow FMVs, not being able to use the EyeToy, and files larger than 4gb because you can use NTFS format.
+                    It's also a pain, it took me multiple days of hyperfocusing on nothing else, and it was all Microsoft's fault.
+                    <br>
+                    <br>
+                    See, Microsoft tries its best to wrap users in bubble wrap. For example, 
+                    Windows defaults to not letting you download anything that's not theirs.
+                    This tendency made the setting up an SMB server for the PS2 difficult, 
+                    because Windows turns off SMB possibility in a few different ways that are all hidden.
+                    <br>
+                    <br>
+                    It's supposed to be as easy as setting the IP, Mask, and Port numbers on the PS2 OPL settings and PC,
+                    and sharing the folder with the games.
+                    Instead I spent two days looking at 300 and 301 errors.
+                    <br>
+                    <br>
+                    You have to enable SMB 1.0 in Windows features, which I did.
+                    And promptly recieved more 300 and 301 errors.
+                    After many hours of pleading with a cold plastic machine, restarting my pc, and searching forums, 
+                    I found the answer in having to enable 'insecure guest logons'. 
+                    <br>
+                    <br>
+                    None of this is helped by the fact my PC shipped with Windows 11,
+                    and most of these tutorials for a decades old console are for Windows 10 or earlier, understandably.
+                    <br>
+                    <br>
+                    But, now the SMB method should be set and ready to go, with the OPL and Windows settings saved.
+                    And if anything goes wrong, I know to immediately blame Microsoft in the future.
+                </p>
+            </div>
+        </div>
+        </div>
+    
+        </div>
+
+        <!--functions-->
+        <script>
+            //sidebar functions
+                function openBar() {
+                    document.getElementById("main").style.marginLeft = "25%";
+                    document.getElementById("sideBar").style.width = "25%";
+                    document.getElementById("sideBar").style.display = "block";
+                    document.getElementById("openBar").style.display = 'none';
+                    document.getElementById("foot").style.display='none';
+                }
+                function closeBar() {
+                    document.getElementById("main").style.marginLeft = "0%";
+                    document.getElementById("sideBar").style.display = "none";
+                    document.getElementById("openBar").style.display = "inline-block";
+                    document.getElementById("foot").style.display='block';
+                }
+
+                //slide show
+                var slideIndex = 1;
+                showDivs(slideIndex);
+
+                function plusDivs(n, name) {
+                showDivs(slideIndex += n, name);
+                }
+
+                function showDivs(n, name) {
+                var i;
+                var x = document.getElementsByClassName(name);
+                if (n > x.length) {slideIndex = 1}
+                if (n < 1) {slideIndex = x.length}
+                for (i = 0; i < x.length; i++) {
+                    x[i].style.display = "none";  
+                }
+                x[slideIndex-1].style.display = "block";  
+                }
+
+                //open accordions
+                function openSection(id) {
+                    var x = document.getElementById(id);
+                    if (x.className.indexOf("w3-show") == -1) {
+                        x.className += " w3-show";
+                    } else {
+                        x.className = x.className.replace(" w3-show", "");
+                    }
+                 }
+        </script>
+    </body>
+    <footer id="foot">
+    <!--Footer with disclaimer and privacy policy-->
+        <p>This page/site is for a semester project in IMED 1341</p>
+        <p>Percy Tizio | 6 Dec 2025</p>
+
+        <!-- about us accordion-->
+        <button onclick="openSection('aboutUs')" class="w3button w3-block w3-left-align w3-pale-green">Open About Us</button>
+        <div id="aboutUs" class="w3-container w3-hide w3-blue-gray">
+            <p>This website's purpose is to forcefully remind me how to set up PS2 and PSX rom files to play on my PS2 Slim,
+                because every time I need to do it again, it's been long enough that I forgot how to do the POPS and SMB methods.
+                Each of those two methods took me days to figure out the first time,
+                so in the interest of not going through that again, this will serve as a permanent reminder.
+            </p>
+        </div>
+
+        <br>
+
+        <!-- Privacy policy modal-->
+        <div id="privacyModal">
+            <button onclick="document.getElementById('privacyPolicy').style.display='block'"
+            class="w3-button w3-black">Privacy Policy</button>
+
+            <div id="privacyPolicy" class="w3-modal">
+                <div class="w3-modal-content ">
+                    <header class="w3-container w3-blue-gray">
+                        <span onclick="document.getElementById('privacyPolicy').style.display='none'"
+                        class="w3-button w3-display-topright">&times;</span>
+                        <h3 class="w3-monospace">Privacy Policy</h3>
+                    </header>
+                    <div class="w3-container w3-text-black">
+                        <p>I hereby decree that I probably forgot details needed to set any of this up the first time. 
+                            And that PS2s are finnicky, so some of this is specific to my console only.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</html>
+

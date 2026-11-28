@@ -1,0 +1,56 @@
+/*don't display bar and slideshow*/
+#sideBar, .CDMAGEslides{
+    display: none;
+}
+
+p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/* style images and specific images*/
+img{
+    width: 80%;
+} 
+
+.eyetoy{
+  width: 30%;
+  display: block;
+  margin: auto;
+}
+
+.ps2s{
+  width: 50%;
+  display: block;
+  margin: auto;
+}
+
+/*keep footer above sidebar button*/
+footer{
+  padding-bottom: 8rem;
+}
+
+
+.screenshots{
+  width: 30%;
+  display: block;
+  margin: auto;
+}
+
+/*change widths on small devices
+@media screen and (min-width: 480px) and (max-width: 768px) {
+  img {
+    width: 50%;
+  }
+  .screenshots{
+    width: 85%;
+  }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1200px) {
+  img {
+    width: 75%;
+  }
+    .screenshots{
+    width: 75%;
+  }
+}
